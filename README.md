@@ -42,6 +42,16 @@ The public entry page returned HTTP 200 and rendered local content in Chromium a
 node --check public/app.js
 ```
 
+To run the mobile navigation check locally, install the test dependency and Chromium. The test starts the preview server itself using Python 3.
+
+```sh
+npm ci
+npx playwright install chromium
+npm test
+```
+
+At a 390 × 844 touch viewport the test advances through all twelve stages, decodes each illustration, and checks that the next tap returns to Seed. Set `CHROMIUM_EXECUTABLE` to use an existing Chromium installation.
+
 ### Release scope
 
 Display assets are a dated version. An illustration update belongs in a later reviewed revision. potify-living-archive at `fb7b561b651db339d18724e1f039abc755d43367`. Full illustrated static client.

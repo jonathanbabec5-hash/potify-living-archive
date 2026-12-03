@@ -28,7 +28,11 @@ potify-living-archive/
 │   ├── hero.png
 │   ├── index.html
 │   └── styles.css
+├── tests/
+│   └── stage-navigation.spec.mjs
 ├── .gitignore
 ├── README.md
-└── package.json
+├── package-lock.json
+├── package.json
+└── playwright.config.mjs
 ```
